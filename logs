@@ -1,0 +1,236 @@
+Using device: cuda
+Loaded tokenizer with vocab size: 49152
+Tokenizing dataset...
+Token indices sequence length is longer than the specified maximum sequence length for this model (341094 > 8192). Running this sequence through the model will result in indexing errors
+Step 0 | Loss: 406.9550
+Step 50 | Loss: 36.4596
+Step 100 | Loss: 25.0384
+Step 150 | Loss: 17.4395
+Step 200 | Loss: 13.5514
+Step 250 | Loss: 14.8401
+Step 300 | Loss: 11.2731
+Step 350 | Loss: 12.4355
+Step 400 | Loss: 9.9166
+Step 450 | Loss: 8.1344
+Step 500 | Loss: 7.1243
+
+=== SAMPLE ===
+Hello, my name is.
+
+KING RICHARD II:
+I know, sir, sir.
+
+KING RICHARD II:
+I know, sir.
+
+KING RICHARD II:
+I know, sir.
+
+
+====================
+
+Saved checkpoint: ./checkpoints/step_500.pt
+Step 550 | Loss: 7.9284
+Step 600 | Loss: 7.3920
+Step 650 | Loss: 6.4766
+Step 700 | Loss: 6.5537
+Step 750 | Loss: 6.7981
+Step 800 | Loss: 6.9333
+Step 850 | Loss: 5.3500
+Step 900 | Loss: 5.3046
+Step 950 | Loss: 5.5404
+Step 1000 | Loss: 4.1743
+
+=== SAMPLE ===
+Hello, my name is my husband's death,
+To make my brother's life, and my brother's death,
+To make my brother's death, and my brother,
+That makes makes makes makes makes makes makes makes makes him
+To make him him to him
+====================
+
+Saved checkpoint: ./checkpoints/step_1000.pt
+Step 1050 | Loss: 4.6741
+Step 1100 | Loss: 4.9784
+Step 1150 | Loss: 4.5741
+Step 1200 | Loss: 4.3001
+Step 1250 | Loss: 3.9134
+Step 1300 | Loss: 4.6591
+Step 1350 | Loss: 5.2551
+Step 1400 | Loss: 4.3920
+Step 1450 | Loss: 3.9938
+Step 1500 | Loss: 4.7179
+
+=== SAMPLE ===
+Hello, my name is no man: I will go to the king, I'll no longer stay;
+But if I be, I will not be no wrong.
+But, sir, I will go to take me leave.
+
+GLOUCESTER:
+====================
+
+Saved checkpoint: ./checkpoints/step_1500.pt
+Step 1550 | Loss: 3.8172
+Step 1600 | Loss: 3.6239
+Step 1650 | Loss: 3.1357
+Step 1700 | Loss: 4.1281
+Step 1750 | Loss: 3.4413
+Step 1800 | Loss: 3.8170
+Step 1850 | Loss: 4.3478
+Step 1900 | Loss: 3.2992
+Step 1950 | Loss: 3.3418
+Step 2000 | Loss: 2.6260
+
+=== SAMPLE ===
+Hello, my name is
+My born to the purpose.
+
+LUCENTIO:
+
+KATHARINA:
+'Twere well as yourselves yourselves yourselves yourselves,
+But, as I, be the man my eyes.
+
+PETRUCHIO
+====================
+
+Saved checkpoint: ./checkpoints/step_2000.pt
+Step 2050 | Loss: 3.4536
+Step 2100 | Loss: 2.2325
+Step 2150 | Loss: 3.1715
+Step 2200 | Loss: 2.4190
+Step 2250 | Loss: 2.4857
+Step 2300 | Loss: 3.0351
+Step 2350 | Loss: 2.6178
+Step 2400 | Loss: 2.2223
+Step 2450 | Loss: 1.6948
+Step 2500 | Loss: 2.7844
+
+=== SAMPLE ===
+Hello, my name is a
+Who is in the without without without without them.
+
+LORD ROSS:
+Well, well; he shall not: the king will not be.
+
+LADY ANNE:
+I'll rest betide the chamber
+====================
+
+Saved checkpoint: ./checkpoints/step_2500.pt
+Step 2550 | Loss: 2.3028
+Step 2600 | Loss: 1.8376
+Step 2650 | Loss: 1.4254
+Step 2700 | Loss: 1.5220
+Step 2750 | Loss: 1.1812
+Step 2800 | Loss: 1.3182
+Step 2850 | Loss: 0.8315
+Step 2900 | Loss: 0.9396
+Step 2950 | Loss: 1.6297
+Step 3000 | Loss: 0.8656
+
+=== SAMPLE ===
+Hello, my name is none;
+And when it is done, sir, I haveRe.
+
+HENRY BOLINGBROKE:
+I thank thee, gentle Percy; and be sure
+I have been down in spake of him:
+
+====================
+
+Saved checkpoint: ./checkpoints/step_3000.pt
+Step 3050 | Loss: 1.1032
+Step 3100 | Loss: 0.5524
+Step 3150 | Loss: 0.9516
+Step 3200 | Loss: 1.0524
+Step 3250 | Loss: 1.4837
+Step 3300 | Loss: 0.5915
+Step 3350 | Loss: 1.7191
+Step 3400 | Loss: 1.0284
+Step 3450 | Loss: 0.7528
+Step 3500 | Loss: 1.2494
+
+=== SAMPLE ===
+Hello, my name is here come.
+
+DUKE VINCENTIO:
+As in a man, provost, as it is,
+You know the provost: your father is
+ good will have found the business of his haste.
+
+====================
+
+Saved checkpoint: ./checkpoints/step_3500.pt
+Step 3550 | Loss: 0.7274
+Step 3600 | Loss: 0.8722
+Step 3650 | Loss: 1.1361
+Step 3700 | Loss: 1.0903
+Step 3750 | Loss: 0.3060
+Step 3800 | Loss: 0.7771
+Step 3850 | Loss: 0.5219
+Step 3900 | Loss: 0.5988
+Step 3950 | Loss: 0.7082
+Step 4000 | Loss: 0.5043
+
+=== SAMPLE ===
+Hello, my name iswell.
+
+PETRUCHIO:
+Why, is my Kate, I look not with her kind of such beauty;
+ bite not,y, she is my clothes: but my
+ whilst I long to have some chat with her,
+====================
+
+Saved checkpoint: ./checkpoints/step_4000.pt
+Step 4050 | Loss: 0.6155
+Step 4100 | Loss: 0.4950
+Step 4150 | Loss: 0.5387
+Step 4200 | Loss: 0.4080
+Step 4250 | Loss: 0.3988
+Step 4300 | Loss: 0.5444
+Step 4350 | Loss: 0.3259
+Step 4400 | Loss: 0.2864
+Step 4450 | Loss: 0.7713
+Step 4500 | Loss: 0.3383
+
+=== SAMPLE ===
+Hello, my name is as swift in matter.
+
+ANGELO:
+Well, let her be admitted.
+See you the fornicatress be removed:
+Let have needful, but not lavish my shameless
+ taught the sweet labours of gratitude
+====================
+
+Saved checkpoint: ./checkpoints/step_4500.pt
+Step 4550 | Loss: 0.3339
+Step 4600 | Loss: 0.3630
+Step 4650 | Loss: 0.6149
+Step 4700 | Loss: 0.5443
+Step 4750 | Loss: 0.3068
+Step 4800 | Loss: 0.3555
+Step 4850 | Loss: 0.8129
+Step 4900 | Loss: 0.5670
+Step 4950 | Loss: 0.8750
+Training complete. Saved: ./checkpoints/final.pt
+
+Using device: cuda
+Loaded tokenizer with vocab size: 49152
+Tokenizing dataset...
+Token indices sequence length is longer than the specified maximum sequence length for this model (341094 > 8192). Running this sequence through the model will result in indexing errors
+Resumed from step 5000
+Step 5000 | Loss: 0.9381
+
+=== SAMPLE ===
+Hello, my name is once;
+I have seen a lady of much furious, and
+My wife isent to be spent in hand.
+Of this world and twenty thousand fighting:
+A sin I have an-Third Citizen:
+And so farewell, good sweet
+====================
+
+Saved checkpoint: ./checkpoints/step_5000.pt
+Training complete. Saved: ./checkpoints/final.pt
